@@ -20,8 +20,8 @@ export default function Services() {
           </div>
           <div className="service-card glass-card">
             <span className="icon">📅</span>
-            <h3>Bi-Weekly Service</h3>
-            <p>Every other week poop scooping service. A great balance of cleanliness and value for households with one or two dogs.</p>
+            <h3>Twice a Week Service</h3>
+            <p>Twice a week poop scooping service. A great balance of cleanliness and value for households with multiple dogs.</p>
           </div>
           <div className="service-card glass-card">
             <span className="icon">⭐</span>

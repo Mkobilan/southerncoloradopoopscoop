@@ -182,11 +182,11 @@ const jsonLd = {
               description:
                 "Deep initial dog poop cleanup for yards with accumulated waste in Pueblo, CO.",
             },
-            price: "25.00",
+            price: "40.00",
             priceCurrency: "USD",
             priceSpecification: {
               "@type": "PriceSpecification",
-              minPrice: "25.00",
+              minPrice: "40.00",
               maxPrice: "100.00",
               priceCurrency: "USD",
             },

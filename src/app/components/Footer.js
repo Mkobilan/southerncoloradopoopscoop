@@ -10,8 +10,8 @@ export default function Footer() {
             <Image
               src="/logo.png"
               alt="Southern Colorado Poop Scoop Logo"
-              width={150}
-              height={45}
+              width={250}
+              height={75}
               className="footer-logo"
             />
             <h3 style={{ fontSize: "1.1rem", marginBottom: "0.5rem" }}>Southern Colorado Poop Scoop</h3>

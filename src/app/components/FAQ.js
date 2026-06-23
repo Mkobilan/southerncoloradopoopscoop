@@ -8,7 +8,7 @@ const faqs = [
   },
   {
     question: "How much does dog poop scooping cost in Pueblo?",
-    answer: "Our pricing is simple and affordable. Weekly visits are just $10 per visit ($40/month), bi-weekly visits are $20 per visit ($80/month), and three-times-weekly visits are $25 per visit ($100/month). One-time cleanups are $40, and initial cleanings range from $25-$100 depending on yard condition."
+    answer: "Our pricing is simple and affordable. Weekly visits are just $10 per week ($40/month), twice a week visits are $20 per week ($80/month), and three-times-weekly visits are $25 per week ($100/month). One-time cleanups are $40, and initial cleanings range from $40-$100 depending on yard condition."
   },
   {
     question: "Do I need to be home when you come?",
@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     question: "Can I schedule a one-time yard cleanup?",
-    answer: "Yes! Our one-time cleanup service is $40 and is perfect for spring cleaning, moving in/out, or getting your yard back in shape. For yards with heavy accumulation, our initial cleaning service ranges from $25-$100."
+    answer: "Yes! Our one-time cleanup service is $40 and is perfect for spring cleaning, moving in/out, or getting your yard back in shape. For yards with heavy accumulation, our initial cleaning service ranges from $40-$100."
   },
   {
     question: "What if I have multiple dogs?",
