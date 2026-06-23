@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://southerncoloradopoopscoop.com/sitemap.xml
+Sitemap: https://southerncoloradopoopscoop.vercel.app/sitemap.xml

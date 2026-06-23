@@ -8,8 +8,7 @@ export default function Pricing() {
         </p>
 
         <div className="pricing-grid">
-          <div className="pricing-card glass-card popular">
-            <div className="popular-badge">Most Popular</div>
+          <div className="pricing-card glass-card">
             <h3>Weekly Visit</h3>
             <div className="price">$10<span style={{fontSize: "1rem", color: "var(--text-secondary)"}}>/week</span></div>
             <div className="desc">$40/month. The best value for a consistently clean yard.</div>
@@ -23,7 +22,8 @@ export default function Pricing() {
             </div>
           </div>
 
-          <div className="pricing-card glass-card">
+          <div className="pricing-card glass-card popular">
+            <div className="popular-badge">Most Popular</div>
             <h3>Twice a Week Visit</h3>
             <div className="price">$20<span style={{fontSize: "1rem", color: "var(--text-secondary)"}}>/week</span></div>
             <div className="desc">$80/month. A great option for multiple dogs.</div>
