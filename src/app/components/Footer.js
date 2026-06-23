@@ -13,6 +13,7 @@ export default function Footer() {
               width={250}
               height={75}
               className="footer-logo"
+              style={{ width: "250px", height: "auto", maxWidth: "100%" }}
             />
             <h3 style={{ fontSize: "1.1rem", marginBottom: "0.5rem" }}>Southern Colorado Poop Scoop</h3>
             <p style={{ fontSize: "0.9rem", marginBottom: "1rem" }}>Pueblo&apos;s Premier Dog Poop Removal Service</p>
